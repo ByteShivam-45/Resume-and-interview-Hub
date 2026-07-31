@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resume & Interview Hub</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+}
+
+header{
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:white;
+padding:35px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+}
+
+header p{
+margin-top:10px;
+opacity:.9;
+}
+
+.search{
+padding:25px;
+text-align:center;
+background:white;
+}
+
+.search input{
+width:90%;
+max-width:700px;
+padding:15px;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+padding:22px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.card ul{
+list-style:none;
+}
+
+.card li{
+margin:12px 0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:10px;
+}
+
+.card a{
+text-decoration:none;
+color:#111827;
+font-weight:600;
+}
+
+.card button{
+background:#2563eb;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#1d4ed8;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+text-align:center;
+background:#111827;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🚀 Resume & Interview Hub</h1>
+
+<p>Your One Stop Platform for Placements & Career Preparation</p>
+
+</header>
+
+<div class="search">
+
+<input type="text" id="search" placeholder="Search Resources...">
+
+</div>
+
+<div class="container" id="cards">
+
+<div class="card">
+<h2>📄 Resume Building</h2>
+
+<ul>
+
+<li><a href="https://www.overleaf.com/latex/templates/tagged/cv" target="_blank">Overleaf Resume Templates</a><button onclick="openSite('https://www.overleaf.com/latex/templates/tagged/cv')">Open</button></li>
+
+<li><a href="https://novoresume.com/" target="_blank">NovoResume</a><button onclick="openSite('https://novoresume.com/')">Open</button></li>
+
+<li><a href="https://www.canva.com/resumes/" target="_blank">Canva Resume</a><button onclick="openSite('https://www.canva.com/resumes/')">Open</button></li>
+
+<li><a href="https://rxresu.me/" target="_blank">Reactive Resume</a><button onclick="openSite('https://rxresu.me/')">Open</button></li>
+
+</ul>
+</div>
+
+<div class="card">
+
+<h2>✅ ATS Resume Checkers</h2>
+
+<ul>
+
+<li><a href="https://resumeworded.com/" target="_blank">Resume Worded</a><button onclick="openSite('https://resumeworded.com/')">Open</button></li>
+
+<li><a href="https://www.jobscan.co/" target="_blank">Jobscan</a><button onclick="openSite('https://www.jobscan.co/')">Open</button></li>
+
+<li><a href="https://enhancv.com/" target="_blank">Enhancv ATS</a><button onclick="openSite('https://enhancv.com/')">Open</button></li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>💻 Coding Practice</h2>
+
+<ul>
+
+<li><a href="https://leetcode.com/" target="_blank">LeetCode</a><button onclick="openSite('https://leetcode.com/')">Open</button></li>
+
+<li><a href="https://www.geeksforgeeks.org/" target="_blank">GeeksforGeeks</a><button onclick="openSite('https://www.geeksforgeeks.org/')">Open</button></li>
+
+<li><a href="https://codeforces.com/" target="_blank">Codeforces</a><button onclick="openSite('https://codeforces.com/')">Open</button></li>
+
+<li><a href="https://www.hackerrank.com/" target="_blank">HackerRank</a><button onclick="openSite('https://www.hackerrank.com/')">Open</button></li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Interview Preparation</h2>
+
+<ul>
+
+<li><a href="https://takeuforward.org/" target="_blank">TakeUForward</a><button onclick="openSite('https://takeuforward.org/')">Open</button></li>
+
+<li><a href="https://www.interviewbit.com/" target="_blank">InterviewBit</a><button onclick="openSite('https://www.interviewbit.com/')">Open</button></li>
+
+<li><a href="https://www.pramp.com/" target="_blank">Pramp</a><button onclick="openSite('https://www.pramp.com/')">Open</button></li>
+
+<li><a href="https://www.exponent.com/" target="_blank">Exponent</a><button onclick="openSite('https://www.exponent.com/')">Open</button></li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🗣️ HR Interview</h2>
+
+<ul>
+
+<li><a href="https://www.indeed.com/career-advice/interviewing" target="_blank">Indeed HR Questions</a><button onclick="openSite('https://www.indeed.com/career-advice/interviewing')">Open</button></li>
+
+<li><a href="https://www.themuse.com/" target="_blank">The Muse</a><button onclick="openSite('https://www.themuse.com/')">Open</button></li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏢 Career Pages</h2>
+
+<ul>
+
+<li><a href="https://careers.google.com/" target="_blank">Google</a><button onclick="openSite('https://careers.google.com/')">Open</button></li>
+
+<li><a href="https://www.microsoft.com/careers" target="_blank">Microsoft</a><button onclick="openSite('https://www.microsoft.com/careers')">Open</button></li>
+
+<li><a href="https://careers.amazon.com/" target="_blank">Amazon</a><button onclick="openSite('https://careers.amazon.com/')">Open</button></li>
+
+<li><a href="https://careers.ibm.com/" target="_blank">IBM</a><button onclick="openSite('https://careers.ibm.com/')">Open</button></li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+Made with ❤️ for Students & Developers
+
+</footer>
+
+<script>
+
+function openSite(url){
+window.open(url,'_blank');
+}
+
+const search=document.getElementById("search");
+
+search.addEventListener("keyup",function(){
+
+let value=this.value.toLowerCase();
+
+document.querySelectorAll(".card").forEach(card=>{
+
+if(card.innerText.toLowerCase().includes(value))
+card.style.display="block";
+else
+card.style.display="none";
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
